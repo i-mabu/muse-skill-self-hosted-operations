@@ -9,3 +9,4 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Added
 
 - Initial portable packaging of the Self-Hosted Service Operations Muse skill: `SKILL.md`, `skill.yaml`, bilingual README, and a CI validation workflow.
+- MIT License (`LICENSE`) and public release.

@@ -10,4 +10,4 @@ Install this repository as a Muse custom skill (a directory containing `SKILL.md
 
 ## License
 
-No license has been granted yet. All rights reserved until a license is added.
+MIT License. See [LICENSE](LICENSE).
