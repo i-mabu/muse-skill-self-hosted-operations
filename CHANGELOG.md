@@ -1,0 +1,11 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## [Unreleased]
+
+### Added
+
+- Initial portable packaging of the Self-Hosted Service Operations Muse skill: `SKILL.md`, `skill.yaml`, bilingual README, and a CI validation workflow.

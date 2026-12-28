@@ -1,0 +1,5 @@
+name: "self_hosted_operations"
+title: "Self-Hosted Service Operations"
+description: "Deploy, update, restart, consolidate, retire, renew, monitor, and back up self-hosted services and bots without replaying old notifications, reviving stopped services, or breaking the running system."
+category: "Work and knowledge"
+include_in_prompt: true

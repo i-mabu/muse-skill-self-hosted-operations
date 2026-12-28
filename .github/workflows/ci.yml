@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate skill files
+        run: |
+          python3 - <<'PY'
+          import pathlib, sys
+          root = pathlib.Path(".")
+          ok = True
+          for name in ("SKILL.md", "skill.yaml"):
+              if not (root / name).is_file():
+                  print(f"missing {name}"); ok = False
+          if ok:
+              text = (root / "skill.yaml").read_text(encoding="utf-8")
+              for key in ("name:", "title:", "description:"):
+                  if key not in text:
+                      print(f"skill.yaml missing {key}"); ok = False
+              if not (root / "SKILL.md").read_text(encoding="utf-8").strip():
+                  print("SKILL.md is empty"); ok = False
+          sys.exit(0 if ok else 1)
+          PY
