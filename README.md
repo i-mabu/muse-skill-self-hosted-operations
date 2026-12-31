@@ -1,13 +1,13 @@
 # 🖥️ Self-Hosted Service Operations
 
-[日本語](README.ja.md)
+[English](README.en.md) | [日本語](README.md)
 
-A Muse skill for deploying, updating, restarting, consolidating, retiring, renewing, monitoring, and backing up self-hosted services and bots: no replayed notifications after a restart, no revived services after a host consolidation, renewal inside payment means that actually work, monitoring without nagging, and backups reported with evidence.
+セルフホストのサービスとBotのデプロイ、更新、再起動、集約、廃止、契約更新、監視、バックアップのためのClaude Skillです。再起動後の通知再送防止、ホスト集約後の意図しない復活防止、実際に使える支払い手段の範囲内での更新、催促にならない監視、証拠付きのバックアップ報告を扱います。
 
-## Usage
+## 使い方
 
-Install this repository as a Muse custom skill (a directory containing `SKILL.md` and `skill.yaml`), then ask Muse for work in this area; the skill's `description` in `skill.yaml` decides when it is loaded.
+このリポジトリをClaudeのカスタムSkill（`SKILL.md` と `skill.yaml` を含むディレクトリ）として配置し、この分野の作業を依頼してください。読み込みの判断は `skill.yaml` の `description` で行われます。
 
-## License
+## ライセンス
 
-MIT License. See [LICENSE](LICENSE).
+MITライセンスです。詳細は [LICENSE](LICENSE) を参照してください。
